@@ -1,0 +1,69 @@
+{
+  "origin": "https://lodgenearme.pages.dev",
+  "siteName": "Lodges Near Me",
+  "slug": "lodge-booking-and-check-in-guide",
+  "categoryLabel": "lodge",
+  "kicker": "Stay planning and guest checklist",
+  "title": "Choosing a Lodge in India: Check-in, Safety, Amenities and Booking Checklist",
+  "description": "Compare nearby lodges with practical checks for location, total price, identity requirements, room facilities, cancellation terms and guest safety.",
+  "intro": "A lodge listing can help you find a place to stay, but property details and policies should be confirmed directly before arrival. Compare the complete price, check-in rules, room facilities and cancellation conditions instead of relying on a short listing description.",
+  "guideCardTitle": "Lodge guide: booking, check-in and guest safety",
+  "guideCardDescription": "Prepare for a stay by confirming the property, full price, rules and facilities.",
+  "sections": [
+    {
+      "heading": "Confirm the property and total price",
+      "body": "Check the property's exact address, entrance, phone number and booking reference. Ask whether the quoted price includes taxes, extra guests, late check-in, parking or other charges. Confirm the room type, occupancy limit, payment schedule and cancellation policy in writing before sending an advance.",
+      "points": [
+        "Verify the property contact using its official booking channel.",
+        "Confirm room type, guest count and check-in window.",
+        "Ask for the complete price and any deposit or cancellation terms.",
+        "Keep the booking confirmation and payment receipt."
+      ]
+    },
+    {
+      "heading": "Understand check-in requirements and house rules",
+      "body": "Accommodation providers may request identity documents and follow local guest-registration rules. Ask which documents are accepted and how they are handled. Do not send identity documents to an unverified personal account. Confirm visitor, smoking, alcohol, noise and local house rules before arrival to avoid a dispute at check-in.",
+      "points": [
+        "Ask which valid identity documents are accepted for each guest.",
+        "Confirm check-in and check-out times and late-arrival arrangements.",
+        "Check visitor and quiet-hour policies.",
+        "Use the property's official payment channel and obtain a receipt."
+      ]
+    },
+    {
+      "heading": "Check the room and safety basics on arrival",
+      "body": "Inspect the room, locks, bathroom, electrical fittings and the condition of linen when you arrive. Locate the reception or emergency contact and understand how to report a maintenance issue. If the accommodation differs materially from the booking, document the issue and contact the booking provider promptly.",
+      "points": [
+        "Check door locks, windows and basic room condition.",
+        "Confirm the room matches the booked occupancy and facilities.",
+        "Locate reception and emergency exits or instructions.",
+        "Report discrepancies through the documented booking channel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What identity documents are needed for hotel or lodge check-in?",
+      "a": "Requirements depend on current rules and property policy. Ask the property which valid documents it accepts for every guest and avoid sharing identity information with unverified contacts."
+    },
+    {
+      "q": "Should I pay a lodge advance before confirming the booking?",
+      "a": "Verify the property and booking terms first. Use the official booking or property payment channel and keep a written confirmation and receipt."
+    },
+    {
+      "q": "How do I compare a lodge's real total price?",
+      "a": "Ask whether taxes, extra guests, parking, late check-in, meals and deposits are included. Confirm the cancellation and refund policy in writing."
+    },
+    {
+      "q": "What should I do if the room does not match the booking?",
+      "a": "Document the mismatch and contact reception or the booking provider promptly. Keep the booking reference, payment receipt and communication record."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Tourism, Government of India",
+      "url": "https://tourism.gov.in/",
+      "note": "Official tourism information; confirm property-specific requirements directly."
+    }
+  ]
+}
