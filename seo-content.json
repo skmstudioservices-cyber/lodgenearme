@@ -65,5 +65,66 @@
       "url": "https://tourism.gov.in/",
       "note": "Official tourism information; confirm property-specific requirements directly."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "lodge-booking-room-standards-guest-rules-and-arrival-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "lodge",
+      "title": "Choosing a Lodge: Room Standards, Guest Rules, Payment and Arrival Checks",
+      "description": "A practical lodge-booking checklist covering room details, guest policies, payment terms, arrival instructions and basic safety.",
+      "intro": "A lodge listing can help you discover a place to stay, but it cannot confirm room availability, current facilities or guest policies. Contact the property, check its full address and request written confirmation of the room and charges before travelling.",
+      "sections": [
+        {
+          "heading": "Confirm the property and room details",
+          "body": "Check that the lodge name and address match the booking information. Ask what is included in the room, whether the bathroom is attached, and which facilities are currently available. Photos and third-party listings may be old, so confirm any feature that is important to your stay.",
+          "points": [
+            "Match the property name and full address.",
+            "Confirm room type, occupancy and facilities included.",
+            "Ask about current maintenance or access restrictions where relevant."
+          ]
+        },
+        {
+          "heading": "Understand guest rules and payment terms",
+          "body": "Guest identification, age, visitor, check-in and payment policies can vary by property and local requirements. Ask the lodge directly and read the booking terms. Confirm whether taxes, deposits and extra-person charges are included, and request a receipt for payments.",
+          "points": [
+            "Check identity and guest policies before booking.",
+            "Confirm taxes, deposits and any additional charges.",
+            "Use traceable payment channels and keep the receipt."
+          ]
+        },
+        {
+          "heading": "Plan a safe arrival and keep confirmation",
+          "body": "Ask about the reception location, late-arrival arrangements and the best entrance. Share your travel plan with someone you trust and keep the booking reference available. If the property cannot confirm the booking or address, verify it through the original platform before making payment or travelling.",
+          "points": [
+            "Confirm the entrance and arrival procedure in advance.",
+            "Save the booking reference and official property contact.",
+            "Resolve any mismatch through the booking platform before paying again."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Are lodge listings always up to date?",
+          "a": "No. Facilities, rooms and policies can change. Confirm important details with the property before travelling."
+        },
+        {
+          "q": "What should I check before paying a lodge?",
+          "a": "Confirm the room, total price, taxes, deposits, guest policy and cancellation terms, then keep a receipt."
+        },
+        {
+          "q": "What if the property cannot find my booking?",
+          "a": "Check your confirmation and contact the original booking platform or property through its official channel before paying again."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Tourism, Government of India",
+          "url": "https://tourism.gov.in/",
+          "note": "Official tourism information; confirm property-specific requirements directly."
+        }
+      ]
+    }
   ]
 }
